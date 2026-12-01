@@ -1,15 +1,15 @@
 {
-  "version": "0.93.2",
-  "notes": "KMT Kalibriersoftware 0.93.2",
-  "pub_date": "2026-12-01T18:43:36Z",
+  "version": "0.93.3",
+  "notes": "KMT Kalibriersoftware 0.93.3",
+  "pub_date": "2026-12-01T23:45:39Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ0NNeGQ5WWtqTm5ENm5tVnAyY2xDRncvZ2dWbnIyVDZhYlZoL3ZmM0wrSGlNcWo4NFMrcUw3NFYzMVNIaFZlb0FWU3BGUlFTSWFya0w0RHlKV1NWdmpuQk5TbkNWaHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUwNjE1CWZpbGU6S01UIEthbGlicmllcnNvZnR3YXJlLmFwcC50YXIuZ3oKWkJDL0pCL0oyeUtidG1TeGdvZkIxb0xTYVN2Mi9kRmY3YStSQ0lVQXdxMDZ1OTMxcU52aFU2UkdwVEhLeS9XNThpYzR5S3J5N255RG9QTnA4V2VmQUE9PQo=",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-cal-releases/raw/main/releases/0.93.2/KMT%20Kalibriersoftware.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ0NNeGQ5WWtqTm0weGdldk94bXVyellxZkl3eXhPU1N3MzEwUXBOQ0kwQ2tLMVlyV0ZMSDBWR0d6ODRjeHZDM21qNUpZTlFza25GR0ticWxwVEdDSUxCSjcwZ2poWncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY4NzM4CWZpbGU6S01UIEthbGlicmllcnNvZnR3YXJlLmFwcC50YXIuZ3oKWUVSRzQyWk1hSVMyTy9OZGJOTFhyRm5jcVNHV2pXZTVheHU3M2ZjYnV1T1lyU1BnQ29ZTTdCeVpvempkbGh3VUUraFlFQUl6YWtMWTl5S3FaTzBNQXc9PQo=",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-cal-releases/raw/main/releases/0.93.3/KMT%20Kalibriersoftware.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ0NNeGQ5WWtqTm5ENm5tVnAyY2xDRncvZ2dWbnIyVDZhYlZoL3ZmM0wrSGlNcWo4NFMrcUw3NFYzMVNIaFZlb0FWU3BGUlFTSWFya0w0RHlKV1NWdmpuQk5TbkNWaHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUwNjE1CWZpbGU6S01UIEthbGlicmllcnNvZnR3YXJlLmFwcC50YXIuZ3oKWkJDL0pCL0oyeUtidG1TeGdvZkIxb0xTYVN2Mi9kRmY3YStSQ0lVQXdxMDZ1OTMxcU52aFU2UkdwVEhLeS9XNThpYzR5S3J5N255RG9QTnA4V2VmQUE9PQo=",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-cal-releases/raw/main/releases/0.93.2/KMT%20Kalibriersoftware.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ0NNeGQ5WWtqTm0weGdldk94bXVyellxZkl3eXhPU1N3MzEwUXBOQ0kwQ2tLMVlyV0ZMSDBWR0d6ODRjeHZDM21qNUpZTlFza25GR0ticWxwVEdDSUxCSjcwZ2poWncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY4NzM4CWZpbGU6S01UIEthbGlicmllcnNvZnR3YXJlLmFwcC50YXIuZ3oKWUVSRzQyWk1hSVMyTy9OZGJOTFhyRm5jcVNHV2pXZTVheHU3M2ZjYnV1T1lyU1BnQ29ZTTdCeVpvempkbGh3VUUraFlFQUl6YWtMWTl5S3FaTzBNQXc9PQo=",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-cal-releases/raw/main/releases/0.93.3/KMT%20Kalibriersoftware.app.tar.gz"
     }
   }
 }
